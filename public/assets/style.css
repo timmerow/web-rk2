@@ -74,7 +74,7 @@ h3 { font-size: 1.45rem; }
 .hero-copy .button:hover { background: white; }
 .eyebrow { color: var(--soft); margin: 0 0 .6rem; font-size: .88rem; font-weight: 650; letter-spacing: .04em; }
 .hero .eyebrow { color: #dce5ca; }
-.slideshow { position: relative; align-self: stretch; min-width: 0; aspect-ratio: 3 / 2; }
+.slideshow { position: relative; align-self: stretch; width: 100%; aspect-ratio: 3 / 2; }
 .slideshow > div:first-child, .slideshow figure { height: 100%; }
 .slideshow figure { margin: 0; position: relative; }
 .slideshow .tea-photo { height: 100%; aspect-ratio: auto; }
